@@ -1,0 +1,184 @@
+.core {
+  background: var(--bg-dark);
+}
+
+.coreGrid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 80px;
+  align-items: start;
+}
+
+.coreLeft h2 { margin: 8px 0 20px; }
+.coreLeft p { font-size: 1rem; }
+.coreBtn { margin-top: 32px; }
+
+.coreCard {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 8px;
+  padding: 36px;
+}
+
+.coreCardLabel {
+  font-family: var(--font-display);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 20px;
+}
+
+.coreItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+.coreItem:last-child { border-bottom: none; }
+
+.coreCheck { color: var(--gold); flex-shrink: 0; margin-top: 2px; }
+
+.coreItemTitle {
+  font-family: var(--font-display);
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-white);
+  margin-bottom: 4px;
+  line-height: 1.3;
+}
+
+.coreItemDesc {
+  font-size: 0.83rem;
+  color: var(--text-muted-light);
+  line-height: 1.5;
+}
+
+/* Optimization */
+.optimization {
+  background: var(--bg-cream);
+}
+
+.optGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.optGrid h2 {
+  color: var(--text-dark);
+  margin: 8px 0 20px;
+}
+
+.optGrid p { color: #555; font-size: 1rem; }
+
+.optList {
+  list-style: none;
+  margin-top: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.optList li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.95rem;
+  color: var(--text-dark);
+}
+
+.optVisual {}
+
+.metricCard {
+  background: var(--bg-darker);
+  border-radius: 8px;
+  padding: 32px;
+  border: 1px solid var(--border-dark);
+}
+
+.metricLabel {
+  font-family: var(--font-display);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 20px;
+}
+
+.metricRows {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.metricRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border-dark);
+  font-size: 0.9rem;
+  color: rgba(255,255,255,0.7);
+}
+.metricRow:last-child { border-bottom: none; }
+
+.metricTrend {
+  color: #5DB88A;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+/* Add-Ons */
+.addons {
+  background: var(--bg-dark);
+}
+
+.addonsHeader {
+  text-align: center;
+  max-width: 560px;
+  margin: 0 auto 48px;
+}
+
+.addonsHeader h2 { margin: 8px 0 12px; }
+
+.addonCard {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.addonTag {
+  display: inline-block;
+  font-family: var(--font-display);
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gold);
+  border: 1px solid rgba(200,166,77,0.3);
+  padding: 3px 10px;
+  border-radius: 2px;
+  width: fit-content;
+}
+
+.addonCard h3 {
+  font-size: 1.05rem;
+  color: var(--text-white);
+}
+
+.addonCard p { font-size: 0.9rem; }
+
+.addonsCta {
+  text-align: center;
+  margin-top: 48px;
+}
+
+@media (max-width: 900px) {
+  .coreGrid, .optGrid { grid-template-columns: 1fr; gap: 40px; }
+}
